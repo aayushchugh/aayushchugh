@@ -19,6 +19,10 @@ Hey there! I’m a Freelance Full Stack Web Developer from Mohali, India, trying
  💡I'm currently learning Go
 <br>
 
+### Agent skills
+
+The agent skills I use are at [skills.ayushchugh.com](https://skills.ayushchugh.com). The package is [@aayushchugh/skills](https://github.com/aayushchugh/skills).
+
 ### Skills
 
 <div align="left">
