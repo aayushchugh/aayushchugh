@@ -4,15 +4,13 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Ayush Chugh
 ===================================================================================================================================
 
-Passionate Full Stack developer from India. On way to master Programming.
+Software engineer. Team lead at Avenue Ticketing.
 
 ## About Me
 
-Hey there! I’m a Freelance Full Stack Web Developer from Mohali, India, trying to make the internet a bit cooler one website at a time. My job is to create fancy, user-friendly digital stuff, and I’ve done a bunch of projects that show off my skills and creative ideas. Or at least, that’s what I tell people.
+I'm a software engineer in Chandigarh, India. I lead a team at Avenue Ticketing building a ticketing platform, and I write about engineering at [ayushchugh.com](https://ayushchugh.com).
 
-**Let’s make the web a more exciting place, one quirky line of code at a time!**
-
- ✉️  You can contact me at [hey@ayushchugh.com](mailto:hey@ayushchugh.com) or book a [1:1](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ32m0Ha13-Djq7bDeqBFdEgjmkBLk3uIF9LGwK2eIrl1BGBVxBAhqnpYj7ealqSNG0JYpSUTikB?gv=true) session
+ ✉️  You can contact me at [hey@ayushchugh.com](mailto:hey@ayushchugh.com) or book a [1:1](https://topmate.io/aayushchugh) session
  <br />
  🚀  I'm currently working on [avenueticket.com](http://avenueticket.com)
  <br />
